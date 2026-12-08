@@ -5,9 +5,9 @@ description: Design and review polished, human-looking web and app UI with high 
 
 # UI Design
 
-Goal: UI that looks like one person with taste made it for this specific product. Not the average of every SaaS template.
+Goal: UI that looks like one person with taste made it for this specific product, not the average of every SaaS template.
 
-Core idea: AI-looking UI is a pile of defaults nobody chose. Polish is a pile of small decisions that are consistent. So every visible choice (font, color, radius, shadow, spacing, copy) needs a reason that comes from the product, not "it's modern" or "it's clean".
+Core idea: AI-looking UI is a pile of defaults nobody chose. Polish is a pile of small, consistent decisions. So every visible choice (font, color, radius, shadow, spacing, copy) needs a reason that comes from the product, not "it's modern" or "it's clean".
 
 If the project already has a design system, brand or a user-supplied direction, that wins over everything here. Use this skill to execute it with more care, not to replace it.
 
@@ -18,7 +18,7 @@ If the project already has a design system, brand or a user-supplied direction, 
 3. **Design in grayscale first.** Get hierarchy, spacing and alignment right with no color. Add the accent last and sparingly.
 4. **Build with real content.** Real copy, real numbers or none. No lorem, no "John Doe", no invented stats or testimonials. See `references/copy-and-content.md`.
 5. **Design every state.** Hover, focus, active, disabled, loading, empty, error, success, long text, zero items, 1 item, 1000 items. See `references/states-and-motion.md`.
-6. **Look at it.** Screenshot at 390, 768, 1440 px, light and dark if supported. Open the images and inspect. Describing the page is not checking it. See `references/review-checklist.md`.
+6. **Look at it.** Screenshot at 390, 768, 1440 px, light and dark if supported. Open the images and inspect them. Describing the page in words is not the same as looking at it. See `references/review-checklist.md`.
 7. **Fix in this order:** structure and hierarchy, spacing and alignment, type, color, then motion and decoration. A spacing fix is wasted if the structure changes after.
 
 ## The 10 rules that matter most
