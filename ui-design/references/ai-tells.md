@@ -12,7 +12,7 @@ A tell is evidence of a default nobody chose. One of these on its own can be fin
 | Three equal cards with icon in a rounded square | Same | Unequal emphasis, a list, a table, a real screenshot, or just text. |
 | One radius and one soft shadow on everything | Library defaults (`rounded-xl shadow-lg`) | Radius scale by size, designed elevation, hairlines. |
 | Card inside a card inside a card | Habit | One surface, hairline dividers, space. |
-| Glassmorphism, backdrop blur, glow | Trend over-representation | Solid surfaces. Blur only for genuinely layered UI (sticky nav over content, a sheet). |
+| Glassmorphism, backdrop blur, glow | Over-represented trend | Solid surfaces. Blur only for genuinely layered UI (sticky nav over content, a sheet). |
 | Fade-up on every section, bounce easing, count-up stats | Default motion gesture | One deliberate moment. Motion only responds to user actions or explains something. |
 | Same padding (24px) everywhere | Single token reuse | Vary rhythm to show grouping and importance. |
 | Emoji as feature icons | Marketing habit | One icon set, or none. |
