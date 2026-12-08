@@ -7,7 +7,7 @@ Pick values once, put them in tokens, reuse everywhere. Numbers below are starti
 - Scale (px): 4, 8, 12, 16, 24, 32, 48, 64, 96, 128. Do not invent in-between values like 13 or 27.
 - Inside a component: 8 to 16. Between components: 16 to 32. Between page sections: 64 to 128.
 - Proximity is grouping. Label to its input: 4 to 8. Field to next field: 16 to 24. Group to group: 32+.
-- Vary section spacing. Hero and key moments get more air. The same padding on every section reads as a template.
+- Vary section spacing. Hero sections and important moments get more air. The same padding on every section reads as a template.
 - Start with too much space and remove. Dense is easy to fix later, cramped layouts rarely get relief.
 - Padding around an icon inside a button or chip: icon needs at least 8px from the edge, and equal optical padding on all sides.
 - Equal-height paired controls: input, button and select next to each other share one height (36, 40 or 44) and one radius.
